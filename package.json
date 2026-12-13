@@ -1,1 +1,6 @@
-{"description":"LAST COURSE — 10x6 turn-based tactics: sweep eats 2 columns every 2 rounds, 4 vs 6, intent badges.","name":"last-course-tactics","private":true,"type":"module"}
+{
+  "description": "LAST COURSE v2 \u2014 10x6 turn-based tactics: SPD activation, dual cyan/crimson highlight, sweep clears columns, KO the 32-HP Baron before the R8 final clear.",
+  "name": "last-course-tactics",
+  "private": true,
+  "type": "module"
+}
